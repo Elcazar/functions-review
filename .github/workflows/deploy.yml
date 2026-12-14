@@ -31,3 +31,5 @@ jobs:
         run: |
           gcloud functions deploy http_hello_world --runtime python311 --trigger-http --entry-point http_hello_world --region us-central1 --allow-unauthenticated
 
+# gcloud functions logs read process_file --region us-central1
+# gcloud functions describe http_hello_world --region=us-central1 --format='value(url)'
